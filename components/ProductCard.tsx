@@ -9,7 +9,7 @@ interface Props {
 
 const ProductCard = ({product}: Props) => {
   return (
-    <Link href={`/products/${product._id}`} className="product-card">
+    <Link href={`/products/${product._id?.toString()}/${product.url?.split("product-page/")[1]}`} className="product-card">
         <div className='product-card_img-container'>
             <img
                 src={product.image}
@@ -40,3 +40,5 @@ const ProductCard = ({product}: Props) => {
 }
 
 export default ProductCard
+
+

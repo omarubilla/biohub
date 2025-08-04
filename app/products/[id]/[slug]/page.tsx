@@ -9,14 +9,15 @@ import PriceInfoCard from '@/components/PriceInfoCard'
 import { getSimilarProducts } from '@/lib/actions'
 import ProductCard from '@/components/ProductCard'
 import Modal from '@/components/Modal'
+import CompetitorProductCard from '@/components/CompetitorProductCard'
 
-type Props = {
-    params: Promise<{ id: string}>;
-}
+type PageProps = {
+    params: Promise<{ id: string, slug: string }>;
+};
 
-const ProductDetails = async ({params}: Props) => {
+const ProductDetails = async ({params}: PageProps) => {
 
-  const {id} = await params;
+  const { id, slug } = await params;
 
   if (!id) {
     throw new Error("product id is missing");
@@ -25,6 +26,12 @@ const ProductDetails = async ({params}: Props) => {
   const product: Product = await getProductById(id);
 
   if(!product) redirect('/')
+
+  const expectedSlug = product.url?.split("product-page/")[1];
+
+  if (expectedSlug && expectedSlug !== slug) {
+    redirect(`/products/${id}/${expectedSlug}`);
+  }
 
   const similarProducts = await getSimilarProducts(id);
 
@@ -55,6 +62,7 @@ const ProductDetails = async ({params}: Props) => {
               >
                 Visit Product
               </Link>
+              Catalog#: SBB-UP0172 | SKU: 0172
             </div>
 
             <div className='flex items-center gap-3'>
@@ -94,7 +102,7 @@ const ProductDetails = async ({params}: Props) => {
           <div className='product-info'>
             <div className='flex flex-col gap-2'>
               <p className='text-[34px] text-secondary font-bold'>
-                {product.currency} {formatNumber(product.currentPrice)}
+                $ {formatNumber(product.currentPrice)}
               </p>
               <p className='text-[21px] text-black opacity-50 line-through'>
                 {product.currency} {formatNumber(product.originalPrice)}
@@ -139,25 +147,25 @@ const ProductDetails = async ({params}: Props) => {
               <PriceInfoCard
                 title="Current Price"
                 iconSrc="/assets/icons/price-tag.svg"
-                value={`${product.currency} ${formatNumber(product.currentPrice)}`}
+                value={`$ ${formatNumber(product.currentPrice)}`}
                 borderColor="#b6dbff"
               />
               <PriceInfoCard
                 title="Average Price"
                 iconSrc="/assets/icons/chart.svg"
-                value={`${product.currency} ${formatNumber(product.averagePrice)}`}
+                value={`$ ${formatNumber(product.averagePrice)}`}
                 borderColor="#b6dbff"
               />
               <PriceInfoCard
                 title="Highest Price"
                 iconSrc="/assets/icons/arrow-up.svg"
-                value={`${product.currency} ${formatNumber(product.highestPrice)}`}
+                value={`$ ${formatNumber(product.highestPrice)}`}
                 borderColor="#b6dbff"
               />
               <PriceInfoCard
                 title="Lowest Price"
                 iconSrc="/assets/icons/arrow-down.svg"
-                value={`${product.currency} ${formatNumber(product.lowestPrice)}`}
+                value={`$ ${formatNumber(product.lowestPrice)}`}
                 borderColor="#BEFFC5"
               />
             </div>
@@ -194,12 +202,17 @@ const ProductDetails = async ({params}: Props) => {
       
       {similarProducts && similarProducts?.length > 0 && (
         <div className='py-14 flex flex-col gap-2 w-full'>
-          <p className='section-text'> Similar Products</p>
+          <p className='section-text'> Other Sellers</p>
 
-          <div className='flex flex-wrap gap-10 mt-7 w-full'>
-            {similarProducts?.map((product) => (
-              <ProductCard key={product._id} product={product} />
-            ))}
+          <div className='grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-6 mt-7 w-full'>
+          {similarProducts?.map((product, index) => (
+            <div key={product._id} className='flex flex-col items-center text-center'>
+              <p className='text-sm font-semibold mb-2'>
+                {["UBO Bio", "Life Sensors", "BPS-Bioscience", "RnD Systems", "Ubiquigent"][index % 5]}
+              </p>
+              <CompetitorProductCard product={product} />
+            </div>
+          ))}
           </div>
         </div>
       )}

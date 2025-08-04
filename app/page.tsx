@@ -3,14 +3,27 @@ import Image from "next/image"
 import Searchbar from "@/components/Searchbar"
 import { getAllProducts } from '@/lib/actions';
 import ProductCard from '@/components/ProductCard';
+import Landing from "@/app/landing/src/Landing";
+
+
+import ShopPage from './shop/page'
+
+// const Page = () => {
+//   return <ShopPage />;
+// };
+
+// export default Page;
 
 
 const Home = async () => {
 
 const allProducts = await getAllProducts();
+console.log("Fetched allProducts:", allProducts); // ✅ Log added here
 
   return (
     <>
+    <Landing />
+    
     <section className='px-6 md:px-20 py-24 border-2 border-blue-500'>
         <div className='flex max-xl:flex-col gap-16'>
             <div className='flex flex-col justify-center'>
@@ -43,11 +56,17 @@ const allProducts = await getAllProducts();
         <h2 className='section-text'>Trending</h2>
 
         <div className='flex flex-wrap gap-x-8 gap-y-16'>
-            {allProducts?.map
-            ((product) => (
-                <ProductCard key={product._id} product={product} />
-            ))}
-        </div>
+            {allProducts?.map((product, index) => {
+                console.log('Rendering product:', product._id, typeof product._id);
+
+                return (
+                <ProductCard
+                    key={product._id?.toString?.() ?? `fallback-${index}`}
+                    product={product}
+                />
+                );
+            })}
+            </div>
     </section>
     </>
   )

@@ -1,7 +1,7 @@
 "use server"
 
 import { revalidatePath } from "next/cache";
-import { scrapeAmazonProduct, scrapeBioProduct } from "../scraper";
+import { scrapeAmazonProduct, scrapeBioProduct, scrapeSBBProduct } from "../scraper";
 import { connectToDB, isConnected } from "../scraper/mongoose";
 import Product from "../models/product.model";
 import { getAveragePrice, getHighestPrice, getLowestPrice } from "../utils";
@@ -20,7 +20,7 @@ export async function scrapeAndStoreProduct(productUrl: string) {
 
         // Ensure scraping happens only after a successful DB connection
         if (isConnected) {
-            const scrapedProduct = await scrapeAmazonProduct(productUrl);
+            const scrapedProduct = await scrapeSBBProduct(productUrl);
             console.log("Product scraped:", scrapedProduct);
 
             if (!scrapedProduct) return;
@@ -74,6 +74,21 @@ export async function getProductById(productId: string) {
     }
 }
 
+export async function getProductBySlug(slug: string) {
+    try {
+      await connectToDB();
+  
+      const product = await Product.findOne({
+        url: { $regex: `${slug}$` }  // Ends with the slug
+      });
+  
+      return product || null;
+    } catch (error) {
+      console.log(error);
+      return null;
+    }
+  }
+
 export async function getAllProducts() {
     try {
         connectToDB();
@@ -105,6 +120,26 @@ export async function getSimilarProducts(productId: string) {
         console.log(error);
     }
 }
+
+export async function getSimilarProductsBySlug(slug: string) {
+    try {
+      connectToDB();
+  
+      const currentProduct = await Product.findOne({ slug });
+  
+      if (!currentProduct) return null;
+  
+      const similarProducts = await Product.find({
+        slug: { $ne: slug }, // exclude the current product
+      }).limit(3);
+  
+      return similarProducts;
+      
+    } catch (error) {
+      console.log("Error in getSimilarProducts:", error);
+      return null;
+    }
+  }
 
 export async function addUserEmailToProduct(productId: string, userEmail: string) {
     try {

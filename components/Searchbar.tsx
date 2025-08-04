@@ -41,6 +41,24 @@ const isValidCompetitorURL = (url: string) => {
     return false;
 };
 
+const isValidSBBUrl = (url: string) => {
+    try {
+        const parsedURL = new URL(url);
+        const hostname = parsedURL.hostname;
+
+        // Validate UBP Bio domain
+        if (
+            hostname.includes('south-bay-bio.com') 
+        ) {
+            return true;
+        }
+    } catch (error) {
+        return false;
+    }
+
+    return false;
+};
+
 const SearchBar = () => {
     const [searchPrompt, setSearchPrompt] = useState('');
     const [isLoading, setIsLoading] = useState(false);
@@ -48,9 +66,9 @@ const SearchBar = () => {
     const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
         event.preventDefault();
 
-        const isValidLink = isValidAmazonProductURL(searchPrompt);
+        const isValidLink = isValidSBBUrl(searchPrompt);
 
-        if(!isValidLink) return alert('Please provide a valid Amazon link')
+        if(!isValidLink) return alert('Please provide a valid *** link')
 
         try {
             setIsLoading(true);

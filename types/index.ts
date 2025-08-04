@@ -9,6 +9,7 @@ export type PriceHistoryItem = {
   export type Product = {
     _id?: string;
     url: string;
+    slug: string;
     currency: string;
     image: string;
     title: string;
@@ -20,6 +21,26 @@ export type PriceHistoryItem = {
     averagePrice: number;
     discountRate: number;
     description: string;
+
+      /** —— NEW FIELDS —— */
+    productOverview?: string;
+    specification?: {
+      quantity?: string;
+      molecularWeight?: string;
+      purity?: string;
+      substrateProperties?: string;
+      storageBuffer?: string;
+      solubility?: string;
+    };
+    certificatesOfAnalysis?: {
+      label?: string;
+      url: string;         // must start with "SBB…"
+    };
+    citationsAndReferences?: string[];
+
+    /** —————————— */
+
+
     category: string;
     reviewsCount: number;
     stars: number;

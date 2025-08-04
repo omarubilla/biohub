@@ -24,7 +24,6 @@ export async function GET() {
                     ...currentProduct.priceHistory,
                     { price: scrapedProduct.currentPrice}
                 ]
-
                 const product = {
                     ...scrapedProduct,
                     priceHistory: updatedPriceHistory,

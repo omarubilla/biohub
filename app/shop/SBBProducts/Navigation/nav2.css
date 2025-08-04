@@ -1,0 +1,70 @@
+.nav {
+    background-color: white; /* Sets the black background */
+    position: fixed;
+    top: 0; /* Aligns it to the top of the viewport */
+    left: 0; /* Starts from the left */
+    width: 100%; /* Full width of the viewport */
+    height: 4rem; /* Adjust height as needed */
+    display: flex;
+    flex-direction: row; /* Align items horizontally */
+    gap: 1.5625rem;
+    justify-content: center; /* Center nav items horizontally */
+    align-items: center; /* Center nav items vertically */
+    z-index: 10;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Optional shadow for depth */
+}
+
+.nav-about,
+.nav-skills,
+.nav-projects,
+.nav-contact {
+    transform: none; /* Remove vertical transforms */
+}
+
+a {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.625rem;
+    text-decoration: none; /* Remove underline */
+}
+
+.page-title {
+    font-size: 0.875rem;
+    color: black;
+    cursor: default;
+}
+
+.nav-link {
+    opacity: 0.7;
+    color: black; /* Ensure links are visible */
+}
+
+.nav-link:hover {
+    opacity: 1;
+    color: #00aaff; /* Optional hover effect */
+}
+
+.nav-link.current {
+    opacity: 1;
+    font-weight: bold; /* Highlight the current link */
+}
+
+@media (max-width: 1100px) {
+    .nav {
+        flex-wrap: wrap; /* Allow items to wrap on smaller screens */
+        height: auto; /* Adjust height for wrapping */
+        padding: 0.5rem 1rem;
+    }
+    .nav-link {
+        width: auto; /* Allow links to size dynamically */
+    }
+    .nav-link img {
+        cursor: pointer;
+        width: 2rem; /* Adjust icon size for smaller screens */
+    }
+    .page-title {
+        display: none; /* Hide text labels on smaller screens */
+    }
+}
