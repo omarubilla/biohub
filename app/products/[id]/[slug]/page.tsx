@@ -35,16 +35,27 @@ const ProductDetails = async ({params}: PageProps) => {
 
   const similarProducts = await getSimilarProducts(id);
 
+  const cleanImageUrl = product.image.replace('blur_2,', '');
+
+  function upscaleWixImage(url: string): string {
+    return url
+      .replace(/blur_2,?/, '') // Remove blur
+      .replace(/fill\/w_\d+,h_\d+/, `fit/w_800,h_800`); // Upscale
+  }
+
   return (
     <div className='product-container'>
       <div className='flex gap-28 xl:flex-row flex-col'>
         <div className='product-image'>
           <img
-            src={product.image}
+            src={upscaleWixImage(product.image)}
             alt={product.title}
             width={580}
-            height={400}
-            className="mx-auto"
+            style={{
+              width: '100%',
+              height: 'auto',
+            }}
+            className="w-full h-auto object-contain"
           />
         </div>
 
@@ -142,6 +153,10 @@ const ProductDetails = async ({params}: PageProps) => {
             </div>
           </div>
 
+          <div>
+            Price compared amongst all sellers worldwide. 
+          </div>
+
           <div className='my-7 flex flex-col gap-5'>
             <div className='flex gap-5 flex-wrap'>
               <PriceInfoCard
@@ -194,13 +209,13 @@ const ProductDetails = async ({params}: PageProps) => {
             height={22}
           />
 
-          <Link href="/" className='text-base text-white'>
+          <Link href={product.url} className='text-base text-white'>
             Buy Now
           </Link>
         </button>
       </div>
       
-      {similarProducts && similarProducts?.length > 0 && (
+      {/* {similarProducts && similarProducts?.length > 0 && (
         <div className='py-14 flex flex-col gap-2 w-full'>
           <p className='section-text'> Other Sellers</p>
 
@@ -215,7 +230,7 @@ const ProductDetails = async ({params}: PageProps) => {
           ))}
           </div>
         </div>
-      )}
+      )} */}
     </div>
   )
 }
