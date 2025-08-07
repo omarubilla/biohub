@@ -9,14 +9,16 @@ function slugify(name: string): string {
       .trim()
       .replace(/\s+/g, '-')     // Replace spaces with dashes
   }
+
+  const PUBLIC_BASE_URL = "https://www.southbaybiohub.com"
   
   export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const productUrls = bioProducts.map(product => ({
-      url: `${process.env.NEXT_PUBLIC_BASE_URL}/product/${slugify(product.name)}`
+      url: `${PUBLIC_BASE_URL}/product/${slugify(product.name)}`
     }));
   
     return [
-      { url: `${process.env.NEXT_PUBLIC_BASE_URL}/about` },
+      { url: `${PUBLIC_BASE_URL}/about` },
       ...productUrls,
     ];
   }
