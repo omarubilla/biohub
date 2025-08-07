@@ -86,7 +86,7 @@ function App() {
     }
     
     return filteredProducts.map(
-      ({id, img, title, category, rating, reviews, prevPrice, newPrice}) => {
+      ({id, url, img, title, category, rating, reviews, prevPrice, newPrice}) => {
         
       console.log("Rendering product with ID:", id.toString());
 
@@ -94,6 +94,7 @@ function App() {
         <Card 
         key={Math.random()}
         id={id.toString()}
+        url={url}
         img={img}
         title={title}
         category={category}

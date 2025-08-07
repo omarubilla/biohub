@@ -1,4 +1,4 @@
-import { getProductById } from '@/lib/actions'
+import { getProductById, getProductBySlug } from '@/lib/actions'
 import React from 'react'
 import { redirect } from 'next/navigation'
 import Image from 'next/image'
@@ -19,19 +19,22 @@ const ProductDetails = async ({params}: PageProps) => {
 
   const { id, slug } = await params;
 
-  if (!id) {
-    throw new Error("product id is missing");
-  }
+  // if (!id) {
+  //   throw new Error("product id is missing");
+  // }
 
-  const product: Product = await getProductById(id);
+  //const product: Product = await getProductById(id);
+
+  const product: Product = await getProductBySlug(slug);
+
 
   if(!product) redirect('/')
 
   const expectedSlug = product.url?.split("product-page/")[1];
 
-  if (expectedSlug && expectedSlug !== slug) {
-    redirect(`/products/${id}/${expectedSlug}`);
-  }
+  // if (expectedSlug && expectedSlug !== slug) {
+  //   redirect(`/products/${id}/${expectedSlug}`);
+  // }
 
   const similarProducts = await getSimilarProducts(id);
 

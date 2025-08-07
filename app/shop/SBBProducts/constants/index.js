@@ -115,6 +115,7 @@ export const popularProducts = [
   },
   {
     id: '686da95917e1437d56b1a14f',
+    url: 'https://www.south-bay-bio.com/product-page/biotin-parkin-park2',
     name: 'Biotin-Parkin (PARK2)',
     title: 'Biotin-Parkin (PARK2)',
     img: 'https://static.wixstatic.com/media/8c0a19_5ad21672199d4b689559adc6e2031f64~mv2.png/v1/fill/w_524,h_602,al_c,lg_1/8c0a19_5ad21672199d4b689559adc6e2031f64~mv2.png',
@@ -192,6 +193,7 @@ export const bioProducts = [
     },
     {
       id: '686da8f717e1437d56b1a145',
+      url: 'https://www.south-bay-bio.com/product-page/ddb1-cereblon-crbn',
       name: 'DDB1/Cereblon (CRBN)',
       title: 'DDB1/Cereblon (CRBN)',
       img: 'https://static.wixstatic.com/media/8c0a19_f41a4217f36f4f7fa806a48ff8fd5a34~mv2.png/v1/fill/w_439,h_519,al_c/8c0a19_f41a4217f36f4f7fa806a48ff8fd5a34~mv2.png',
@@ -207,6 +209,7 @@ export const bioProducts = [
 
     {
         id: '6889268c57373e89d595f8f3',
+        url: 'https://www.south-bay-bio.com/product-page/xiap-e3-ligase-tr-fret-kit',
         name: 'XIAP E3 Ligase TR-FRET Kit',
         title: 'XIAP E3 Ligase TR-FRET Kit',
         img: 'https://static.wixstatic.com/media/8c0a19_5ad21672199d4b689559adc6e2031f64~mv2.png/v1/fill/w_524,h_602,al_c,lg_1/8c0a19_5ad21672199d4b689559adc6e2031f64~mv2.png',
@@ -222,6 +225,7 @@ export const bioProducts = [
       },
       {
         id: '6889267557373e89d595f8f2',
+        url: 'https://www.south-bay-bio.com/product-page/parkin-park2',
         name: 'Parkin E3 Ligase TR-FRET Kit',
         title: 'Parkin E3 Ligase TR-FRET Kit',
         img: 'https://static.wixstatic.com/media/8c0a19_5ad21672199d4b689559adc6e2031f64~mv2.png/v1/fill/w_524,h_602,al_c,lg_1/8c0a19_5ad21672199d4b689559adc6e2031f64~mv2.png',
@@ -237,6 +241,7 @@ export const bioProducts = [
       },
       {
         id: '6889266557373e89d595f8f1',
+        url: 'https://www.south-bay-bio.com/product-page/nedd4-e3-ligase-tr-fret-kit',
         name: 'NEDD4 E3 Ligase TR-FRET Kit',
         title: 'NEDD4 E3 Ligase TR-FRET Kit',
         img: 'https://static.wixstatic.com/media/8c0a19_5ad21672199d4b689559adc6e2031f64~mv2.png/v1/fill/w_524,h_602,al_c,lg_1/8c0a19_5ad21672199d4b689559adc6e2031f64~mv2.png',
@@ -252,6 +257,7 @@ export const bioProducts = [
       },
       {
         id: '6889265257373e89d595f8ef',
+        url: 'https://www.south-bay-bio.com/product-page/mdm2-e3-ligase-tr-fret-kit',
         name: 'MDM2 E3 Ligase TR-FRET Kit',
         title: 'MDM2 E3 Ligase TR-FRET Kit',
         img: 'https://static.wixstatic.com/media/8c0a19_5ad21672199d4b689559adc6e2031f64~mv2.png/v1/fill/w_524,h_602,al_c,lg_1/8c0a19_5ad21672199d4b689559adc6e2031f64~mv2.png',
@@ -267,8 +273,9 @@ export const bioProducts = [
       },
       {
         id: '6889263557373e89d595f8ed',
+        url: 'https://www.south-bay-bio.com/product-page/itch-e3-ligase-tr-fret-kit',
         name: 'ITCH E3 Ligase TR-FRET Kit',
-        title: 'MDM2 E3 Ligase TR-FRET Kit',
+        title: 'ITCH E3 Ligase TR-FRET Kit',
         img: 'https://static.wixstatic.com/media/8c0a19_5ad21672199d4b689559adc6e2031f64~mv2.png/v1/fill/w_524,h_602,al_c,lg_1/8c0a19_5ad21672199d4b689559adc6e2031f64~mv2.png',
         price: '$395.00',
         imgURL: 'https://www.south-bay-bio.com/product-page/skp1-his6-skp2', // Replace with actual image URL
@@ -282,6 +289,7 @@ export const bioProducts = [
       },
       {
         id: '6889262657373e89d595f8ea',
+        url: 'https://www.south-bay-bio.com/product-page/cullin4a-rbx1-ddb1-crbn-e3-ligase-complex-tr-fret-kit',
         name: 'Cullin4a/Rbx1/DDB1/CRBN - E3 Ligase Complex TR-FRET Kit',
         title: 'Cullin4a/Rbx1/DDB1/CRBN - E3 Ligase Complex TR-FRET Kit',
         img: 'https://static.wixstatic.com/media/8c0a19_5ad21672199d4b689559adc6e2031f64~mv2.png/v1/fill/w_524,h_602,al_c,lg_1/8c0a19_5ad21672199d4b689559adc6e2031f64~mv2.png',
@@ -328,6 +336,7 @@ export const bioProducts = [
 
     {
       id: '686da94617e1437d56b1a14d',
+      url: 'https://www.south-bay-bio.com/product-page/ube3-his-e6ap',
       name: 'UBE3A-His₈ (E6AP)',
       title: 'UBE3A-His₈ (E6AP)',
       img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -342,6 +351,7 @@ export const bioProducts = [
     },
     {
         id: '68892e1157373e89d595fbbc',
+        url: 'https://www.south-bay-bio.com/product-page/k48-penta-ubiquitin',
         name: 'K48 Penta-Ubiquitin',
         title: 'K48 Penta-Ubiquitin',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -357,6 +367,7 @@ export const bioProducts = [
       },
       {
         id: '68892e2657373e89d595fbbf',
+        url: 'https://www.south-bay-bio.com/product-page/k48-tri-ubiquitin',
         name: 'K48 Tri-Ubiquitin',
         title: 'K48 Tri-Ubiquitin',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -372,6 +383,7 @@ export const bioProducts = [
       },
       {
         id: '686da8d017e1437d56b1a141',
+        url: 'https://www.south-bay-bio.com/product-page/avi-ddb1-biotinylated',
         name: 'His8- Avi-DDB1-biotinylated',
         title: 'His8- Avi-DDB1-biotinylated',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -401,6 +413,7 @@ export const bioProducts = [
       },
       {
         id: '686da91317e1437d56b1a149',
+        url: 'https://www.south-bay-bio.com/product-page/skp1-skp2-recombinant-protein',
         name: 'Skp1/His6-Skp2',
         title: 'Skp1/His6-Skp2',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -415,6 +428,7 @@ export const bioProducts = [
       },
       {
         id: '6883d13a9a10913dd6ed95b9',
+        url: 'https://www.south-bay-bio.com/product-page/his10-sars-cov-2-plpro',
         name: 'His10-SARS-CoV-2 (PLpro)',
         title: 'His10-SARS-CoV-2 (PLpro)',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -430,6 +444,7 @@ export const bioProducts = [
       },
       {
         id: '6883d14c9a10913dd6ed95ba',
+        url:'https://www.south-bay-bio.com/product-page/his10-sars-cov-2-mpro-3clpro',
         name: 'His10-SARS-CoV-2 Mpro (3CLpro)',
         title: 'His10-SARS-CoV-2 Mpro (3CLpro)',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -444,7 +459,8 @@ export const bioProducts = [
         description: 'Recombinant UBE3A-His₈ (E6AP), an E3 ligase implicated in various cellular processes.',
       },
       {
-        id: 21,
+        id: '6883d17a9a10913dd6ed95bc',
+        url: 'https://www.south-bay-bio.com/product-page/uchl3-human-recombinant',
         name: 'UCHL3, human recombinant',
         title: 'UCHL3, human recombinant',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -460,6 +476,7 @@ export const bioProducts = [
       },
       {
         id: '6883d18a9a10913dd6ed95bd',
+        url: 'https://www.south-bay-bio.com/product-page/his6-senp1-human-recombinant',
         name: 'His6-SENP1, human recombinant',
         title: 'UCHL3, human recombinant',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -475,6 +492,7 @@ export const bioProducts = [
       },
       {
         id: '6883d1d79a10913dd6ed95c0',
+        url: 'https://www.south-bay-bio.com/product-page/his6-sars-cov-plpro-sars-coronavirus-recombinant',
         name: 'His6-SARS-CoV (PLpro), SARS Coronavirus recombinant',
         title: 'UCHL3, human recombinant',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -490,6 +508,7 @@ export const bioProducts = [
       },
       {
         id: '6883d1ff9a10913dd6ed95c3',
+        url: 'https://www.south-bay-bio.com/product-page/his6-nedp1-human-recombinant',
         name: 'His6-NEDP1, human recombinant',
         title: 'UCHL3, human recombinant',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -519,6 +538,7 @@ export const bioProducts = [
       },
       {
         id: '6883cec39a10913dd6ed95a8',
+        url: 'https://www.south-bay-bio.com/product-page/his6-poly-ubiquitinated-p53-human-recombinant',
         name: 'His6-Poly-Ubiquitinated p53, human recombinant',
         title: 'His6-Poly-Ubiquitinated p53, human recombinant',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -534,6 +554,7 @@ export const bioProducts = [
       },
       {
         id: '68892e4957373e89d595fbc1',
+        url: 'https://www.south-bay-bio.com/product-page/m1-tetra-ubiquitin',
         name: 'M1 Tetra-Ubiqutin',
         title: 'M1 Tetra-Ubiqutin',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -549,6 +570,7 @@ export const bioProducts = [
       },
       {
         id: '68892e7d57373e89d595fbc8',
+        url: 'https://www.south-bay-bio.com/product-page/k29-tetra-ubiquitin',
         name: 'K29 Tetra-Ubiqutin',
         title: 'K29 Tetra-Ubiqutin',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -564,6 +586,7 @@ export const bioProducts = [
       },
       {
         id: '68892eea57373e89d595fbd0',
+        url: 'https://www.south-bay-bio.com/product-page/k29-di-ubiquitin',
         name: 'K29 Di-Ubiquitin',
         title: 'K29 Di-Ubiquitin',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -579,6 +602,7 @@ export const bioProducts = [
       },
       {
         id: '68892e3757373e89d595fbc0',
+        url: 'https://www.south-bay-bio.com/product-page/m1-di-ubiquitin',
         name: 'M1 Di-Ubiquitin',
         title: 'M1 Di-Ubiquitin',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -594,6 +618,7 @@ export const bioProducts = [
       },
       {
         id: '68892f2057373e89d595fc13',
+        url:'https://www.south-bay-bio.com/product-page/k63-di-ubiquitin',
         name: 'K63 Di-Ubiquitin',
         title: 'K63 Di-Ubiquitin Chains',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -609,6 +634,7 @@ export const bioProducts = [
       },
       {
         id: '68892eb757373e89d595fbcc',
+        url: 'https://www.south-bay-bio.com/product-page/k63-tetra-ubiquitin',
         name: 'K63 Tetra-Ubiquitin',
         title: 'K63 Tetra-Ubiquitin',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -624,6 +650,7 @@ export const bioProducts = [
       },
       {
         id: '68892f0e57373e89d595fbd5',
+        url: 'https://www.south-bay-bio.com/product-page/k48-di-ubiquitin',
         name: 'K48 Di-Ubiquitin',
         title: 'K48 Di-Ubiquitin',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -639,6 +666,7 @@ export const bioProducts = [
       },
       {
         id: '68892ea457373e89d595fbcb',
+        url: 'https://www.south-bay-bio.com/product-page/k48-tetra-ubiquitin',
         name: 'K48 Tetra-Ubiquitin',
         title: 'K48 Tetra-Ubiquitin',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -654,6 +682,7 @@ export const bioProducts = [
       },
       {
         id: '68892efb57373e89d595fbd1',
+        url: 'https://www.south-bay-bio.com/product-page/k33-di-ubiquitin',
         name: 'K33 Di-Ubiquitin',
         title: 'K33 Di-Ubiquitin',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -669,6 +698,7 @@ export const bioProducts = [
       },
       {
         id: '68892e9357373e89d595fbc9',
+        url: 'https://www.south-bay-bio.com/product-page/k33-tetra-ubiquitin',
         name: 'K33 Tetra-Ubiquitin',
         title: 'K33 Tetra-Ubiquitin',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -684,6 +714,7 @@ export const bioProducts = [
       },
       {
         id: '68892e6a57373e89d595fbc5',
+        url: 'https://www.south-bay-bio.com/product-page/k11-tetra-ubiquitin',
         name: 'K11 Tetra-Ubiquitin Chains',
         title: 'K11 Tetra-Ubiquitin Chains',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -698,6 +729,7 @@ export const bioProducts = [
       },
       {
         id: '68892edb57373e89d595fbcf',
+        url: 'https://www.south-bay-bio.com/product-page/k11-di-ubiquitin',
         name: 'K11 Di-Ubiquitin',
         title: 'K11 Di-Ubiquitin',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -713,6 +745,7 @@ export const bioProducts = [
       },
       {
         id: '679259d0b6183517c89b05cb',
+        url: 'https://www.south-bay-bio.com/product-page/k6-tetra-ubiquitin',
         name: 'K6 Tetra-Ubiquitin',
         title: 'K6 Tetra-Ubiquitin',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -728,6 +761,7 @@ export const bioProducts = [
       },
       {
         id: '68892ec957373e89d595fbcd',
+        url: 'https://www.south-bay-bio.com/product-page/k6-di-ubiquitin',
         name: 'K6 Di-Ubiquitin',
         title: 'K6 Di-Ubiquitin',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -743,6 +777,7 @@ export const bioProducts = [
       },
       {
         id: '688925e957373e89d595f8e5',
+        url: 'https://www.south-bay-bio.com/product-page/100x-trf-ubiquitin-mix',
         name: '100X TRF-Ubiquitin Mix',
         title: '100X TRF-Ubiquitin Mix',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -758,8 +793,9 @@ export const bioProducts = [
       },
       {
         id: '6889260d57373e89d595f8e9',
+        url: 'https://www.south-bay-bio.com/product-page/fluorescein-ubiquitin-6-fam-ub-human-recombinant',
         name: 'Fluorescein-Ubiquitin (6-FAM-Ub), human recombinant',
-        title: 'Ubiquitin-6-FAM (Recombinant Human) (untagged)',
+        title: 'Fluorescein-Ubiquitin (6-FAM-Ub), human recombinant',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
         price: '$295.00',
         imgURL: 'https://www.south-bay-bio.com/product-page/ube3a-his8-e6ap', // Replace with actual image URL
@@ -773,6 +809,7 @@ export const bioProducts = [
       },
       {
         id: '688925f857373e89d595f8e8',
+        url: 'https://www.south-bay-bio.com/product-page/cy5-ubiquitin-human-recombinant',
         name: 'Cy5-Ubiquitin, Human Recombinant',
         title: 'Ubiquitin-Cy5 (Recombinant Human) (untagged)',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -788,6 +825,7 @@ export const bioProducts = [
       },
       {
         id: '688925db57373e89d595f8e4',
+        url: 'https://www.south-bay-bio.com/product-page/europium-cryptate-ubiquitin-human-recombinant',
         name: 'Europium-Cryptate Ubiquitin, Human Recombinant',
         title: 'Europium-Cryptate Ubiquitin, Human Recombinant',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -803,6 +841,7 @@ export const bioProducts = [
       },
       {
         id: '6883d2409a10913dd6ed95c5',
+        url: 'https://www.south-bay-bio.com/product-page/ktsavlq-rhodamine110-y-glu',
         name: 'KTSAVLQ-Rhodamine110-y-Glu',
         title: 'KTSAVLQ-Rhodamine110-y-Glu',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -832,6 +871,7 @@ export const bioProducts = [
       },
       {
         id: '6883d3d49a10913dd6ed95e1',
+        url: 'https://www.south-bay-bio.com/product-page/ha-ubiquitin-propargylamide',
         name: 'HA-Ubiquitin-Propargylamide',
         title: 'HA-Ubiquitin-Propargylamide',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -862,6 +902,7 @@ export const bioProducts = [
       },
       {
         id: '6883d38f9a10913dd6ed95da',
+        url: 'https://www.south-bay-bio.com/product-page/ha-ubiquitin-vinyl-sulfone',
         name: 'HA-Ubiquitin-Vinyl Sulfone (Recombinant Human) (HA-tagged)',
         title: 'HA-Ubiquitin-Vinyl Sulfone (Recombinant Human) (HA-tagged)',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -878,6 +919,7 @@ export const bioProducts = [
       },
       {
         id: '6883d3a59a10913dd6ed95de',
+        url: 'https://www.south-bay-bio.com/product-page/ha-ubiquitin-vinyl-pentyl-sulfone',
         name: 'HA-Ubiquitin-Vinyl Pentyl Sulfone',
         title: 'HA-Ubiquitin-Vinyl Pentyl Sulfone',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -894,6 +936,7 @@ export const bioProducts = [
       },
       {
         id: '6883d28b9a10913dd6ed95ca',
+        url: 'https://www.south-bay-bio.com/product-page/nedd8-amc',
         name: 'NEDD8-AMC',
         title: 'NEDD8-AMC',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -909,6 +952,7 @@ export const bioProducts = [
       },
       {
         id: '6883d2ed9a10913dd6ed95d0',
+        url: 'https://www.south-bay-bio.com/product-page/ubiquitin-amc',
         name: 'Ubiquitin-AMC',
         title: 'Ubiquitin-AMC',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -924,8 +968,9 @@ export const bioProducts = [
       },
       {
         id: 52,
+        url: 'https://www.south-bay-bio.com/product-page/ubiquitin-propargylamide',
         name: 'Ubiquitin-Propargylamide',
-        title: 'Ubiquitin-AMC',
+        title: 'Ubiquitin-Propargylamide',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
         price: '$295.00',
         imgURL: 'https://www.south-bay-bio.com/product-page/ube3a-his8-e6ap', // Replace with actual image URL
@@ -939,6 +984,7 @@ export const bioProducts = [
       },
       {
         id: '6883d37c9a10913dd6ed95d7',
+        url: 'https://www.south-bay-bio.com/product-page/ubiquitin-aldehyde',
         name: 'Ubiquitin-Aldehyde',
         title: 'Ubiquitin-Aldehyde',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -968,6 +1014,7 @@ export const bioProducts = [
       },
       {
         id: '6883d3bf9a10913dd6ed95df',
+        url: 'https://www.south-bay-bio.com/product-page/ha-ubiquitin-vinyl-methyl-ester',
         name: 'HA-Ubiquitin Vinyl Methyl Ester)',
         title: 'HA-Ubiquitin Vinyl Methyl Ester)',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -998,6 +1045,7 @@ export const bioProducts = [
       },
       {
         id: '6883d3179a10913dd6ed95d3',
+        url: 'https://www.south-bay-bio.com/product-page/ubiquitin-vinyl-sulfone',
         name: 'Ubiquitin (human) (rec.) (Vinyl Sulfone)',
         title: 'UBE3A-His₈ (E6AP)',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -1026,6 +1074,7 @@ export const bioProducts = [
       },
       {
         id: '6883d2c99a10913dd6ed95cd',
+        url: 'https://www.south-bay-bio.com/product-page/sumo2-rhodamine-110',
         name: 'SUMO2 Rhodamine110 (Recombinant Human) (untagged)',
         title: 'SUMO2 Rhodamine110 (Recombinant Human) (untagged)',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -1041,6 +1090,7 @@ export const bioProducts = [
       },
       {
         id: '6883d2a49a10913dd6ed95cc',
+        url: 'https://www.south-bay-bio.com/product-page/sumo1-rhodamine-110',
         name: 'SUMO1 Rhodamine110 (Recombinant Human) (untagged)',
         title: 'SUMO1 Rhodamine110 (Recombinant Human) (untagged)',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -1056,6 +1106,7 @@ export const bioProducts = [
       },
       {
         id: '68891f5e57373e89d595f840',
+        url: 'https://www.south-bay-bio.com/product-page/suc-leu-leu-val-tyr-amc-llvy-amc',
         name: 'Suc-Leu-Leu-Val-Tyr-AMC (LLVY-AMC)',
         title: 'Suc-Leu-Leu-Val-Tyr-AMC (LLVY-AMC)',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -1071,6 +1122,7 @@ export const bioProducts = [
       },
       {
         id: '68891f1557373e89d595f839',
+        url: 'https://www.south-bay-bio.com/product-page/ac-ala-asn-trp-amc-anw-amc',
         name: 'Ac-Ala-Asn-Trp-AMC (Ac-ANW-AMC)',
         title: 'Ac-Ala-Asn-Trp-AMC (Ac-ANW-AMC) (untagged)',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -1086,6 +1138,7 @@ export const bioProducts = [
       },
       {
         id: '68891f4b57373e89d595f83f',
+        url: 'https://www.south-bay-bio.com/product-page/ac-trp-leu-ala-amc-wla-amc',
         name: 'Ac-Trp-Leu-Ala-AMC (Ac-WLA-AMC)',
         title: 'Ac-Trp-Leu-Ala-AMC (Ac-WLA-AMC)',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -1101,6 +1154,7 @@ export const bioProducts = [
       },
       {
         id: '68891f2b57373e89d595f83d',
+        url: 'https://www.south-bay-bio.com/product-page/ac-pro-ala-leu-amc-pal-amc',
         name: 'Ac-Pro-Ala-Leu-AMC (Ac-PAL-AMC)',
         title: 'Ac-Pro-Ala-Leu-AMC (Ac-PAL-AMC)',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -1116,6 +1170,7 @@ export const bioProducts = [
       },
       {
         id: '68891f6f57373e89d595f842',
+        url: 'https://www.south-bay-bio.com/product-page/z-leu-leu-glu-amc-lle-amc',
         name: 'Z-Leu-Leu-Glu-AMC (Z-LLE-AMC) (untagged)',
         title: 'Z-Leu-Leu-Glu-AMC (Z-LLE-AMC) (untagged)',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -1131,6 +1186,7 @@ export const bioProducts = [
       },
       {
         id: '6883d2769a10913dd6ed95c9',
+        url: 'https://www.south-bay-bio.com/product-page/nedd8-rhodamine-110',
         name: 'NEDD8 Rhodamine110 (Recombinant Human) (untagged)',
         title: 'NEDD8 Rhodamine110 (Recombinant Human) (untagged)',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -1146,6 +1202,7 @@ export const bioProducts = [
       },
       {
         id: '6883d25c9a10913dd6ed95c7',
+        url: 'https://www.south-bay-bio.com/product-page/isg15-rhodamine-110',
         name: 'ISG15 Rhodamine110 (Recombinant Human) (untagged)',
         title: 'ISG15 Rhodamine110 (Recombinant Human) (untagged)',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -1161,6 +1218,7 @@ export const bioProducts = [
       },
       {
         id: '6883d2dc9a10913dd6ed95cf',
+        url: 'https://www.south-bay-bio.com/product-page/ubiquitin-rhodamine-110',
         name: 'Ubiquitin Rhodamine110 (Recombinant Human) (untagged)',
         title: 'Ubiquitin Rhodamine110 (Recombinant Human) (untagged)',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -1176,6 +1234,7 @@ export const bioProducts = [
       },
       {
         id: '6820f47164e351a650601a61',
+        url: 'https://www.south-bay-bio.com/product-page/ubiquitin-activating-enzyme-uba1-human-recombinant',
         name: 'Ubiquitin Activating Enzyme (UBA1), human recombinant',
         title: 'Ubiquitin Activating Enzyme (UBA1), human recombinant',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -1191,6 +1250,7 @@ export const bioProducts = [
       },
       {
         id: '685b43bf1bb8de24d26a0de4',
+        url: 'https://www.south-bay-bio.com/product-page/ube2d1-human-recombinant',
         name: 'UBE2D1, human recombinant',
         title: 'UBE2D1, human recombinant',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -1206,6 +1266,7 @@ export const bioProducts = [
       },
       {
         id: '685b43d91bb8de24d26a0de5',
+        url: 'https://www.south-bay-bio.com/product-page/ube2d2-human-recombinant',
         name: 'UBE2D2, human recombinant',
         title: 'UBE2D2, human recombinant',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -1221,6 +1282,7 @@ export const bioProducts = [
       },
       {
         id: '685b43ee1bb8de24d26a0de6',
+        url: 'https://www.south-bay-bio.com/product-page/ube2d3-human-recombinant',
         name: 'UBE2D3, human recombinant',
         title: 'UBE2D3, human recombinant',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -1236,6 +1298,7 @@ export const bioProducts = [
       },
       {
         id: '685b44021bb8de24d26a0de8',
+        url: 'https://www.south-bay-bio.com/product-page/ube2l3-human-recombinant',
         name: 'UBE2L3, human recombinant',
         title: 'UBE2L3, human recombinant',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -1251,6 +1314,7 @@ export const bioProducts = [
       },
       {
         id: '685b44151bb8de24d26a0dea',
+        url: 'https://www.south-bay-bio.com/product-page/his6-ube2k-human-recombinant',
         name: 'His6-UBE2K, human recombinant',
         title: 'His6-UBE2K, human recombinant',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -1266,6 +1330,7 @@ export const bioProducts = [
       },
       {
         id: '685b442f1bb8de24d26a0deb',
+        url: 'https://www.south-bay-bio.com/product-page/ubiquitin-human-recombinant',
         name: 'Ubiquitin, human recombinant',
         title: 'Ubiquitin, human recombinant',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -1311,6 +1376,7 @@ export const bioProducts = [
       },
       {
         id: '68891ef857373e89d595f838',
+        url: 'https://www.south-bay-bio.com/product-page/20s-proteasome-rat-rbc',
         name: '20S Proteasome (Rat) (RBC) (untagged)',
         title: '20S Proteasome (Rat) (RBC) (untagged)',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -1326,8 +1392,9 @@ export const bioProducts = [
       },
       {
         id: '68891ebb57373e89d595f833',
+        url: 'https://www.south-bay-bio.com/product-page/20s-proteasome-kit-human-rbc',
         name: '20S Proteasome Kit, human RBC',
-        title: '20S Proteasome (Rat) (RBC) (untagged)',
+        title: '20S Proteasome Kit, human RBC',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
         price: '$295.00',
         imgURL: 'https://www.south-bay-bio.com/product-page/ube3a-his8-e6ap', // Replace with actual image URL
@@ -1341,6 +1408,7 @@ export const bioProducts = [
       },
       {
         id: '68891e8d57373e89d595f830',
+        url: 'https://www.south-bay-bio.com/product-page/20s-immunoproteasome-mouse-spleen',
         name: '20S Immunoproteasome (Mouse) (Spleen)(untagged)',
         title: '20S Immunoproteasome (Mouse) (Spleen)(untagged)',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -1356,6 +1424,7 @@ export const bioProducts = [
       },
       {
         id: '68891ee657373e89d595f837',
+        url: 'https://www.south-bay-bio.com/product-page/20s-proteasome-mouse-rbc',
         name: '20S Proteasome (Mouse) (RBC)(untagged)',
         title: '20S Proteasome (Mouse) (RBC)(untagged)',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -1371,6 +1440,7 @@ export const bioProducts = [
       },
       {
         id: '68891ea157373e89d595f831',
+        url: 'https://www.south-bay-bio.com/product-page/20s-immunoproteasome-rat-spleen',
         name: '20S Immunoproteasome (Rat) (Spleen)(untagged)',
         title: '20S Immunoproteasome (Rat) (Spleen)(untagged)',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -1399,8 +1469,9 @@ export const bioProducts = [
       },
       {
         id: '68891ed157373e89d595f834',
+        url: 'https://www.south-bay-bio.com/product-page/20s-proteasome-human-rbc',
         name: '20S Proteasome, Human RBC',
-        title: '20S Proteasome (Human) (untagged)',
+        title: '20S Proteasome, Human RBC',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
         price: '$295.00',
         imgURL: 'https://www.south-bay-bio.com/product-page/ube3a-his8-e6ap', // Replace with actual image URL
@@ -1414,6 +1485,7 @@ export const bioProducts = [
       },
       {
         id: '68891e6957373e89d595f82c',
+        url: 'https://www.south-bay-bio.com/product-page/20s-immunoproteasome-human-pbmc',
         name: '20S Immunoproteasome (Human) (PBMC) (untagged)',
         title: '20S Immunoproteasome (Human) (PBMC) (untagged)',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
@@ -1457,7 +1529,8 @@ export const bioProducts = [
         description: 'Recombinant UBE3A-His₈ (E6AP), an E3 ligase implicated in various cellular processes.',
       },
       {
-        id: 87,
+        id: '688919af57373e89d595f79e',
+        url: 'https://www.south-bay-bio.com/product-page/20s-immunoproteasome-kit-human-pbmc-1',
         name: '20S Immunoproteasome Kit',
         title: '20S Immunoproteasome Kit',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',

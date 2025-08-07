@@ -99,9 +99,10 @@ function App() {
       );
     }
     
-    return filteredProducts.map(({id, img, title, category, rating, reviews, prevPrice, newPrice}) => (
+    return filteredProducts.map(({id, url, img, title, category, rating, reviews, prevPrice, newPrice}) => (
       <ProductCard
       id={id} 
+      url={url}
       key={Math.random()}
       img={img}
       title={title}

@@ -4,8 +4,9 @@ import { BsFillBagHeartFill } from 'react-icons/bs';
 import Link from 'next/link';
 
 const Card = ({ id, img, title, category, rating, reviews, prevPrice, newPrice, url }) => {
+    console.log(url?.split("product-page/")[1])
     return (
-        <Link href={`/products/${id}/${url?.split("product-page/")[1]}`} className="card">
+        <Link href={`/products/${url?.split("product-page/")[1]}`} className="card">
             <div>
                 <h3 className="card-title">{title}</h3>
                 <img src={img} alt={title} className="card-img" />

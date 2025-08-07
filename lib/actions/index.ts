@@ -70,7 +70,7 @@ export async function getProductById(productId: string) {
         return product;
 
     } catch (error) {
-        console.log(error);
+        console.log("error in getProductById", error);
     }
 }
 
@@ -78,13 +78,16 @@ export async function getProductBySlug(slug: string) {
     try {
       await connectToDB();
   
+      // Match URLs that end with the slug
       const product = await Product.findOne({
-        url: { $regex: `${slug}$` }  // Ends with the slug
+        url: { $regex: `product-page/${slug}$`, $options: 'i' }, // case-insensitive
       });
   
-      return product || null;
+      if (!product) return null;
+  
+      return product;
     } catch (error) {
-      console.log(error);
+      console.log("error in getProductBySlug",error);
       return null;
     }
   }
@@ -98,7 +101,7 @@ export async function getAllProducts() {
         return products;
 
     } catch (error) {
-        console.log(error);
+        console.log("error in getAllProducts",error);
     }
 }
 
@@ -117,7 +120,7 @@ export async function getSimilarProducts(productId: string) {
         return similarProducts;
 
     } catch (error) {
-        console.log(error);
+        console.log("error in getSimilarProducts", error);
     }
 }
 
@@ -165,7 +168,7 @@ export async function addUserEmailToProduct(productId: string, userEmail: string
         }
 
     } catch (error) {
-        console.log(error)
+        console.log("error in addEmailUser",error)
     }
 }
 
