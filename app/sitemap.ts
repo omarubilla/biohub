@@ -14,7 +14,7 @@ function slugify(name: string): string {
   
   export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const productUrls = bioProducts.map(product => ({
-      url: `${PUBLIC_BASE_URL}/product/${slugify(product.name)}`
+      url: `${PUBLIC_BASE_URL}/products/${slugify(product.name)}`
     }));
   
     return [
