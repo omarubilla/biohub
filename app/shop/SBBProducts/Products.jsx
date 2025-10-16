@@ -7,7 +7,7 @@ import Card from '../SBBProducts/Card'
 const Products = ({result}) => { 
   return (
     <>
-    <section className='card-container'> {result} </section>
+    <section className='grid grid-cols-3 gap-6 items-stretch ml-[15rem] mt-8'> {result} </section>
     </>
   )
 }

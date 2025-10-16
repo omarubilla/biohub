@@ -2,6 +2,7 @@ import React from 'react'
 import './Recommended.css'
 import Buttons from '../components/ButtonsSimple'
 
+
 const Recommended = ({handleClick}) => {
   return (
     <>

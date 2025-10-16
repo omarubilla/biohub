@@ -3,9 +3,9 @@ import Category from './Category/Category';
 import Price from './Price/Price';
 import Colors from './Colors/Colors';
 import './Sidebar.css'
+import LanguageSelector from './SpecialOffer/SpecialOffer';
 
-
-const Sidebar = ({handleChange}) => {
+const Sidebar = ({handleChange, selectedLanguages, onLanguageToggle}) => {
   return (
   <>
   <section className='sidebar'>
@@ -14,6 +14,10 @@ const Sidebar = ({handleChange}) => {
     </div>
     <section className='scrollsidebar'>
 
+    <LanguageSelector
+      selected={selectedLanguages}
+      onChange={onLanguageToggle}
+    />  
     <Category handleChange={handleChange}/>
     <Price handleChange={handleChange}/>
     <Colors handleChange={handleChange}/>

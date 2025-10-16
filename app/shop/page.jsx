@@ -17,6 +17,7 @@ import Card from "./SBBProducts/components/Card";
 
 function App() {
 
+  const [selectedLanguages, setSelectedLanguages] = useState([]); // NEW
   const [selectedCategory, setSelectedCategory] = useState(null)
   const [query, setQuery] = useState("")
 
@@ -56,6 +57,14 @@ function App() {
   const handleClick = (event) => {
     setSelectedCategory(event.target.value)
   }
+
+  // NEW: tutorial widget handler — name it specific to avoid collisions
+  const handleLanguageToggle = (event) => {
+    const { checked, value } = event.target;
+    setSelectedLanguages((prev) =>
+      checked ? [...prev, value] : prev.filter((v) => v !== value)
+    );
+  };
 
   function filteredData(products, selected, query) {
     let filteredProducts = products
@@ -113,7 +122,7 @@ function App() {
 
   return (
     <>
-    <Sidebar handleChange={handleChange} />
+    <Sidebar handleChange={handleChange} selectedLanguages={selectedLanguages} onLanguageToggle={handleLanguageToggle}/>
     <Navigation query={query} handleInputChange={handleInputChange} />
     <Recommended handleClick={handleClick} />
     <Products result={result}/>

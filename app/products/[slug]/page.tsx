@@ -157,7 +157,8 @@ const ProductDetails = async ({params}: PageProps) => {
           </div>
 
           <div>
-            Price compared amongst all sellers worldwide. 
+            
+            Price compared amongst all sellers of this product worldwide. 
           </div>
 
           <div className='my-7 flex flex-col gap-5'>
