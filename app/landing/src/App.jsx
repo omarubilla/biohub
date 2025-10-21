@@ -6,7 +6,7 @@ import Recommended from "./Recommended/Recommended";
 import Sidebar from "./Sidebar/Sidebar";
 import { BrowserRouter as Router, Routes, Route } from 
 "react-router-dom";
-import Landing from "./Landing";
+// import Landing from "./Landing";
 import ShopPage from "./ShopPage";
 import PriceWise from "./PriceWise";
 
@@ -21,7 +21,7 @@ const App = () => {
     <Router>
       <Nav />
       <Routes>
-        <Route path="/" element={<Landing/>} />
+        <Route path="/" element={<ShopPage/>} /> 
         <Route path="/skills" element={<ShopPage/>} />
         <Route path="/projects" element={<PriceWise/>} />
         {/* <Route path="/contact" element={<Contact/>} /> */}
