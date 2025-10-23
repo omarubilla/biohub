@@ -371,7 +371,7 @@ export const bioProducts = [
         url: 'https://www.south-bay-bio.com/product-page/k48-tri-ubiquitin',
         name: 'K48 Tri-Ubiquitin',
         title: 'K48 Tri-Ubiquitin',
-        img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
+        img: 'https://static.wixstatic.com/media/8c0a19_8d1c1c2d46b144a39a5866d2df512ccc~mv2.png',
         price: '$295.00',
         imgURL: 'https://www.south-bay-bio.com/product-page/ube3a-his8-e6ap', // Replace with actual image URL
         rating: 4.8,
@@ -1347,6 +1347,7 @@ export const bioProducts = [
       },
       {
         id: '685b43a21bb8de24d26a0de2',
+        url: 'https://www.south-bay-bio.com/product-page/ubiquitin-activating-enzyme-uba1-human-recombinant-his-tagged',
         name: 'Ubiquitin Activating Enzyme (UBA1), human recombinant (His-tagged)',
         title: 'Ubiquitin Activating Enzyme (UBA1), human recombinant (His-tagged)',
         img: 'https://static.wixstatic.com/media/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png/v1/fill/w_744,h_986,al_c/8c0a19_af3766a416fc4f5382ffd34ece2cc4e2~mv2.png',
