@@ -179,6 +179,7 @@ export const newProducts = [
 export const bioProducts = [
     {
       id: '68f92dedb55bb8ac5367b6e1',
+      url: 'https://www.south-bay-bio.com/product-page/26s-proteasome-human-hek293-untagged',
       name: '26S Proteasome (HEK 293)',
       price: '$285.00',
       img: 'https://static.wixstatic.com/media/8c0a19_f1d221ef5d944c9dae0a6f91e6cbfd0d~mv2.png/v1/fill/w_474,h_577,al_c/8c0a19_f1d221ef5d944c9dae0a6f91e6cbfd0d~mv2.png', // Replace with actual image URL

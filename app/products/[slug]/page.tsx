@@ -32,6 +32,9 @@ const ProductDetails = async ({params}: PageProps) => {
 
   const expectedSlug = product.url?.split("product-page/")[1];
 
+  console.log('SHOP LINK:', `/products/${id}/${product.url?.split('product-page/')[1]}`);
+
+
   // if (expectedSlug && expectedSlug !== slug) {
   //   redirect(`/products/${id}/${expectedSlug}`);
   // }
