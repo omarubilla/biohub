@@ -18,7 +18,7 @@
     "dotenv": "^16.4.7",
     "mongodb": "^6.12.0",
     "mongoose": "^8.9.2",
-    "next": "^15.1.5",
+    "next": "15.1.11",
     "nodemailer": "^6.9.16",
     "pupeteer": "^0.0.1",
     "puppeteer": "^24.1.0",
